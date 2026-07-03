@@ -11,7 +11,7 @@ Sonnet, Opus 등 다른 모델로 Claude Code를 돌릴 때 이 문서들을 로
 | `.claude/skills/fable-plan/` | 착수 전 계획 절차 (정찰 → 미지 해소 → 완료 기준 사전 정의) |
 | `.claude/skills/fable-verify/` | 구현 후 적대적 자기검증 절차 (주장 목록화 → 구동 관찰 → 자기 반박) |
 | `.claude/skills/fable-review/` | 다각도 코드 리뷰 절차 (렌즈별 탐색 → 실패 시나리오 → 적대적 확인) |
-| `.claude/skills/fable-orchestrate/` | 멀티에이전트 설계 절차 (관점 분산 → 적대적 검증 → 고갈까지 반복) |
+| `.claude/skills/fable-orchestrate/` | 멀티에이전트·동적 워크플로 설계 절차 (관점 분산 → 적대적 검증 → 고갈까지 반복) |
 
 ## 설치
 
